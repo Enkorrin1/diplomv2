@@ -1,0 +1,7 @@
+{
+    "name": "Game.Diagnostics",
+    "rootNamespace": "Game.Diagnostics",
+    "references": ["Game.Vehicle", "Game.Net", "Game.Items","Game.Player", "Game.Journey", "Game.Station", "Unity.Netcode.Runtime"],
+    "defineConstraints": ["UNITY_EDITOR || DEVELOPMENT_BUILD"],
+    "autoReferenced": true
+}

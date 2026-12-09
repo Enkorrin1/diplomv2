@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac93d162a2ed0174e94593667636fd4f, type: 3}
+  m_Name: CarConfig
+  m_EditorClassIdentifier: Game.Vehicle::Game.Vehicle.VehicleConfig
+  mass: 1300
+  centerOfMass: {x: 0, y: -0.25, z: 0.1}
+  engineForce: 7200
+  reverseForce: 3500
+  brakeForce: 12000
+  handbrakeForce: 5000
+  maxSpeed: 36
+  maxReverseSpeed: 8
+  steerAngleLowSpeed: 34
+  steerAngleHighSpeed: 9
+  steerFadeSpeed: 30
+  steerResponse: 4
+  suspensionRest: 0.35
+  springStrength: 32000
+  damperStrength: 3600
+  wheelRadius: 0.33
+  tireFriction: 1.25
+  lateralStiffness: 0.55
+  handbrakeRearGrip: 0.35
+  rollingResistance: 0.015
+  antiRoll: 0.7

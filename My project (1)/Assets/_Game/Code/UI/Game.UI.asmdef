@@ -1,0 +1,6 @@
+{
+    "name": "Game.UI",
+    "rootNamespace": "Game.UI",
+    "references": ["Game.Vehicle", "Game.Net", "Game.Items", "Game.Player", "Game.Journey", "Game.Station","Unity.Netcode.Runtime", "Unity.InputSystem", "UnityEngine.UI", "Unity.TextMeshPro"],
+    "autoReferenced": true
+}

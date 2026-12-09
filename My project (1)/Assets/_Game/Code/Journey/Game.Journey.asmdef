@@ -1,0 +1,6 @@
+{
+    "name": "Game.Journey",
+    "rootNamespace": "Game.Journey",
+    "references": ["Game.Vehicle", "Game.Net", "Unity.Netcode.Runtime", "Unity.TextMeshPro"],
+    "autoReferenced": true
+}

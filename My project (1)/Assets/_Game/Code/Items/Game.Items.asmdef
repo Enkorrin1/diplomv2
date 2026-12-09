@@ -1,0 +1,6 @@
+{
+    "name": "Game.Items",
+    "rootNamespace": "Game.Items",
+    "references": ["Game.Vehicle", "Unity.Netcode.Runtime", "Unity.Collections"],
+    "autoReferenced": true
+}

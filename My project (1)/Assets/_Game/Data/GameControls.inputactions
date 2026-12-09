@@ -1,0 +1,98 @@
+{
+    "name": "GameControls",
+    "maps": [
+        {
+            "name": "Drive",
+            "id": "6a1f0c21-1111-4a10-9b01-000000000001",
+            "actions": [
+                { "name": "Pedal", "type": "Value", "id": "6a1f0c21-1111-4a10-9b01-000000000002", "expectedControlType": "Axis" },
+                { "name": "Steer", "type": "Value", "id": "6a1f0c21-1111-4a10-9b01-000000000003", "expectedControlType": "Axis" },
+                { "name": "Handbrake", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000004", "expectedControlType": "Button" },
+                { "name": "Look", "type": "Value", "id": "6a1f0c21-1111-4a10-9b01-000000000005", "expectedControlType": "Vector2" },
+                { "name": "ToggleView", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000006", "expectedControlType": "Button" },
+                { "name": "SwapSeat", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000007", "expectedControlType": "Button" },
+                { "name": "Exit", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000008", "expectedControlType": "Button" },
+                { "name": "TakeFromTrunk", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000009", "expectedControlType": "Button" },
+                { "name": "Ignition", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-00000000000a", "expectedControlType": "Button" },
+                { "name": "LowBeam", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-00000000000b", "expectedControlType": "Button" },
+                { "name": "HighBeam", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-00000000000c", "expectedControlType": "Button" }
+            ],
+            "bindings": [
+                { "name": "WS", "id": "6a1f0c21-2222-4a10-9b01-000000000001", "path": "1DAxis", "action": "Pedal", "isComposite": true },
+                { "name": "negative", "id": "6a1f0c21-2222-4a10-9b01-000000000002", "path": "<Keyboard>/s", "action": "Pedal", "isPartOfComposite": true },
+                { "name": "positive", "id": "6a1f0c21-2222-4a10-9b01-000000000003", "path": "<Keyboard>/w", "action": "Pedal", "isPartOfComposite": true },
+                { "name": "Arrows", "id": "6a1f0c21-2222-4a10-9b01-000000000004", "path": "1DAxis", "action": "Pedal", "isComposite": true },
+                { "name": "negative", "id": "6a1f0c21-2222-4a10-9b01-000000000005", "path": "<Keyboard>/downArrow", "action": "Pedal", "isPartOfComposite": true },
+                { "name": "positive", "id": "6a1f0c21-2222-4a10-9b01-000000000006", "path": "<Keyboard>/upArrow", "action": "Pedal", "isPartOfComposite": true },
+                { "name": "AD", "id": "6a1f0c21-2222-4a10-9b01-000000000007", "path": "1DAxis", "action": "Steer", "isComposite": true },
+                { "name": "negative", "id": "6a1f0c21-2222-4a10-9b01-000000000008", "path": "<Keyboard>/a", "action": "Steer", "isPartOfComposite": true },
+                { "name": "positive", "id": "6a1f0c21-2222-4a10-9b01-000000000009", "path": "<Keyboard>/d", "action": "Steer", "isPartOfComposite": true },
+                { "name": "Arrows", "id": "6a1f0c21-2222-4a10-9b01-000000000010", "path": "1DAxis", "action": "Steer", "isComposite": true },
+                { "name": "negative", "id": "6a1f0c21-2222-4a10-9b01-000000000011", "path": "<Keyboard>/leftArrow", "action": "Steer", "isPartOfComposite": true },
+                { "name": "positive", "id": "6a1f0c21-2222-4a10-9b01-000000000012", "path": "<Keyboard>/rightArrow", "action": "Steer", "isPartOfComposite": true },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000013", "path": "<Keyboard>/space", "action": "Handbrake" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000014", "path": "<Mouse>/delta", "action": "Look" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000015", "path": "<Keyboard>/c", "action": "ToggleView" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000016", "path": "<Keyboard>/x", "action": "SwapSeat" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000017", "path": "<Keyboard>/e", "action": "Exit" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000018", "path": "<Keyboard>/f", "action": "Exit" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000019", "path": "<Keyboard>/b", "action": "TakeFromTrunk" },
+                { "id": "6a1f0c21-2222-4a10-9b01-00000000001a", "path": "<Keyboard>/i", "action": "Ignition" },
+                { "id": "6a1f0c21-2222-4a10-9b01-00000000001b", "path": "<Keyboard>/l", "action": "LowBeam" },
+                { "id": "6a1f0c21-2222-4a10-9b01-00000000001c", "path": "<Keyboard>/k", "action": "HighBeam" }
+            ]
+        },
+        {
+            "name": "Foot",
+            "id": "6a1f0c21-1111-4a10-9b01-000000000030",
+            "actions": [
+                { "name": "Move", "type": "Value", "id": "6a1f0c21-1111-4a10-9b01-000000000031", "expectedControlType": "Vector2" },
+                { "name": "Look", "type": "Value", "id": "6a1f0c21-1111-4a10-9b01-000000000032", "expectedControlType": "Vector2" },
+                { "name": "Jump", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000033", "expectedControlType": "Button" },
+                { "name": "Run", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000034", "expectedControlType": "Button" },
+                { "name": "Crouch", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000035", "expectedControlType": "Button" },
+                { "name": "Interact", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000036", "expectedControlType": "Button" },
+                { "name": "Drop", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000037", "expectedControlType": "Button" },
+                { "name": "Throw", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000038", "expectedControlType": "Button" },
+                { "name": "Cycle", "type": "Value", "id": "6a1f0c21-1111-4a10-9b01-000000000039", "expectedControlType": "Axis" },
+                { "name": "Slot1", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000040", "expectedControlType": "Button" },
+                { "name": "Slot2", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000041", "expectedControlType": "Button" },
+                { "name": "Slot3", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000042", "expectedControlType": "Button" },
+                { "name": "Slot4", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000043", "expectedControlType": "Button" },
+                { "name": "Flip", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000044", "expectedControlType": "Button" }
+            ],
+            "bindings": [
+                { "name": "WASD", "id": "6a1f0c21-2222-4a10-9b01-000000000031", "path": "2DVector", "action": "Move", "isComposite": true },
+                { "name": "up", "id": "6a1f0c21-2222-4a10-9b01-000000000032", "path": "<Keyboard>/w", "action": "Move", "isPartOfComposite": true },
+                { "name": "down", "id": "6a1f0c21-2222-4a10-9b01-000000000033", "path": "<Keyboard>/s", "action": "Move", "isPartOfComposite": true },
+                { "name": "left", "id": "6a1f0c21-2222-4a10-9b01-000000000034", "path": "<Keyboard>/a", "action": "Move", "isPartOfComposite": true },
+                { "name": "right", "id": "6a1f0c21-2222-4a10-9b01-000000000035", "path": "<Keyboard>/d", "action": "Move", "isPartOfComposite": true },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000036", "path": "<Mouse>/delta", "action": "Look" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000037", "path": "<Keyboard>/space", "action": "Jump" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000038", "path": "<Keyboard>/leftShift", "action": "Run" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000039", "path": "<Keyboard>/c", "action": "Crouch" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000040", "path": "<Keyboard>/leftCtrl", "action": "Crouch" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000041", "path": "<Keyboard>/e", "action": "Interact" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000042", "path": "<Keyboard>/q", "action": "Drop" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000043", "path": "<Keyboard>/g", "action": "Throw" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000044", "path": "<Mouse>/scroll/y", "action": "Cycle" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000045", "path": "<Keyboard>/1", "action": "Slot1" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000046", "path": "<Keyboard>/2", "action": "Slot2" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000047", "path": "<Keyboard>/3", "action": "Slot3" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000048", "path": "<Keyboard>/4", "action": "Slot4" },
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000049", "path": "<Keyboard>/t", "action": "Flip" }
+            ]
+        },
+        {
+            "name": "Menu",
+            "id": "6a1f0c21-1111-4a10-9b01-000000000010",
+            "actions": [
+                { "name": "Toggle", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000011", "expectedControlType": "Button" }, { "name": "Report", "type": "Button", "id": "6a1f0c21-1111-4a10-9b01-000000000012", "expectedControlType": "Button" }
+            ],
+            "bindings": [
+                { "id": "6a1f0c21-2222-4a10-9b01-000000000020", "path": "<Keyboard>/escape", "action": "Toggle" }, { "id": "6a1f0c21-2222-4a10-9b01-000000000021", "path": "<Keyboard>/tab", "action": "Report" }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47f0206a82c01c444ba3521ec82a0ec2, type: 3}
+  m_Name: Canister
+  m_EditorClassIdentifier: Game.Items::Game.Items.ItemDefinition
+  kind: 1
+  title: "\u041A\u0430\u043D\u0438\u0441\u0442\u0440\u0430"
+  large: 1
+  width: 1
+  depth: 2
+  stack: 1
+  height: 0.42
+  mass: 18
+  use: 1
+  capacity: 10
+  part: {fileID: 0}
+  value: 25
+  loot: 0

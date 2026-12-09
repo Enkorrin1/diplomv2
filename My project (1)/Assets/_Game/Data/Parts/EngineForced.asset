@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09e7152ad5086a443bd03cd09bdf5236, type: 3}
+  m_Name: EngineForced
+  m_EditorClassIdentifier: Game.Vehicle::Game.Vehicle.PartDefinition
+  id: 5
+  slot: 0
+  title: "\u0414\u0432\u0438\u0433\u0430\u0442\u0435\u043B\u044C \u0444\u043E\u0440\u0441\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439"
+  plus: "\u0442\u044F\u0433\u0430 +20 %"
+  minus: "\u0440\u0430\u0441\u0445\u043E\u0434 +25 %, \u0433\u0440\u0435\u0435\u0442\u0441\u044F \u0441\u0438\u043B\u044C\u043D\u0435\u0435"
+  factory: 0
+  price: 260
+  power: 1.2
+  fuel: 1.25
+  heat: 1.2
+  cooling: 1
+  mass: 0
+  roadGrip: 1
+  dirtGrip: 1
+  tyreWear: 1
+  rockProtection: 0
+  frontDamage: 1

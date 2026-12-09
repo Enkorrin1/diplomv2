@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8962cde98cc79984fa7c40bf1da8abbc, type: 3}
+  m_Name: CarSystemsConfig
+  m_EditorClassIdentifier: Game.Vehicle::Game.Vehicle.CarSystemsConfig
+  tankCapacity: 45
+  oilCapacity: 4
+  coolantCapacity: 6
+  startFuel: 30
+  startBattery: 0.9
+  idleFuel: 0.008
+  loadFuel: 0.045
+  massForDoubleFuel: 600
+  ambient: 20
+  idleHeat: 0.6
+  loadHeat: 2.2
+  baseCooling: 0.02
+  airSpeed: 20
+  dryCooling: 0.2
+  warningTemperature: 105
+  hotTemperature: 115
+  criticalTemperature: 130
+  criticalPower: 0.3
+  radiatorLeakBelow: 0.7
+  coolantLeak: 0.05
+  oilLeakBelow: 0.5
+  oilLeak: 0.01
+  oilLow: 1
+  oilLowPower: 0.6
+  oilLowHeat: 1
+  pourRate: 1.5
+  charge: 0.01
+  lowBeamDrain: 0.003
+  highBeamDrain: 0.006
+  startCost: 0.05
+  impactThreshold: 5
+  frameDamage: 0.025
+  radiatorDamage: 2
+  lampDamage: 1.5
+  flatGrip: 0.55
+  flatDrag: 8
+  flatRadius: 0.8
+  removeWheelTime: 5
+  installWheelTime: 5
+  batteryTime: 4
+  repairKitTime: 8
+  flipTime: 6
+  radiatorPatch: 0.6
+  frameRepair: 0.25

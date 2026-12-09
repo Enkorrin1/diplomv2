@@ -1,0 +1,6 @@
+{
+    "name": "Game.Net",
+    "rootNamespace": "Game.Net",
+    "references": ["Game.Vehicle", "Unity.Netcode.Runtime", "Unity.Networking.Transport"],
+    "autoReferenced": true
+}

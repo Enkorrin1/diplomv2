@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09e7152ad5086a443bd03cd09bdf5236, type: 3}
+  m_Name: WheelsMud
+  m_EditorClassIdentifier: Game.Vehicle::Game.Vehicle.PartDefinition
+  id: 7
+  slot: 2
+  title: "\u041A\u043E\u043B\u0451\u0441\u0430 \u0433\u0440\u044F\u0437\u0435\u0432\u044B\u0435"
+  plus: "\u0434\u0435\u0440\u0436\u0430\u0442 \u0433\u0440\u0443\u043D\u0442 \u0438 \u043C\u0435\u043D\u044C\u0448\u0435 \u0432\u044F\u0437\u043D\u0443\u0442"
+  minus: "\u0431\u043E\u043B\u044C\u0448\u0435 \u0440\u0430\u0441\u0445\u043E\u0434, \u0445\u0443\u0436\u0435 \u043D\u0430 \u0430\u0441\u0444\u0430\u043B\u044C\u0442\u0435"
+  factory: 0
+  price: 140
+  power: 1
+  fuel: 1.08
+  heat: 1
+  cooling: 1
+  mass: 0
+  roadGrip: 0.9
+  dirtGrip: 1.4
+  tyreWear: 1
+  rockProtection: 0
+  frontDamage: 1

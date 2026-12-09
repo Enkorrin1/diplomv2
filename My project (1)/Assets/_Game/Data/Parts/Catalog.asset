@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1124a725808c47e4bb947e2dc2f8fe07, type: 3}
+  m_Name: Catalog
+  m_EditorClassIdentifier: Game.Vehicle::Game.Vehicle.PartCatalog
+  parts:
+  - {fileID: 11400000, guid: eec3f8d914399b74aaa57132fb54bd80, type: 2}
+  - {fileID: 11400000, guid: 3366aaf416fb02245a9eed2a48892ded, type: 2}
+  - {fileID: 11400000, guid: b8fbeb830220fe24a94869a208dadf0f, type: 2}
+  - {fileID: 11400000, guid: d9f7b0d8c78ee4940a9298ecc4e53a2f, type: 2}
+  - {fileID: 11400000, guid: 3fcb5ce6879c8ee44b1828ece5871acd, type: 2}
+  - {fileID: 11400000, guid: 8e61d18f332bb874fbbbd8688b36db7c, type: 2}
+  - {fileID: 11400000, guid: 282f9cdf8d17c3647a165e1c27ec4746, type: 2}
+  - {fileID: 11400000, guid: 66ffa0416cccc9f48bd6e54081844454, type: 2}
+  - {fileID: 11400000, guid: 3cc7e3ed0d631554093963ba867ba8e7, type: 2}
+  - {fileID: 11400000, guid: efadb43e5a1e4e44eb2f054d03e2aac2, type: 2}
